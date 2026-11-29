@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner-dawn.png?v=dawn-1">
-    <img src="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner-dawn.webp?v=dawn-1" width="100%" alt="Tushant — backend engineer and creative developer in a twilight wildflower field">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner-video.jpg?v=video-1">
+    <img src="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner-video.webp?v=video-1" width="100%" alt="Anime girl in a snowy wildflower field at dawn">
   </picture>
 </p>
 
@@ -15,7 +15,7 @@
 
 ## About me
 
-I’m **Tushant**, a computer science student in India building reliable backend systems and thoughtful interactive interfaces. I work across TypeScript, Node.js, PostgreSQL, React, and Three.js, and learn by shipping end-to-end projects.
+I’m **Tushant**, a computer science student in India focused on backend engineering and creative development. I build reliable APIs, data-driven applications, and polished interfaces with TypeScript, Node.js, PostgreSQL, React, and Three.js. I care about failure paths, data integrity, accessibility, and shipping complete experiences from database to frontend.
 
 ## Projects
 
