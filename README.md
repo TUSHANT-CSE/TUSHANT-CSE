@@ -8,21 +8,23 @@
 <p align="center"><sub>Computer science student in India · Backend engineering &amp; creative development</sub></p>
 
 <p align="center">
+  <a href="https://studyroom-gilt.vercel.app/login"><img src="https://img.shields.io/badge/STUDYROOM-Live%20app-35A875?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D241B" alt="Open the live StudyRoom app"></a>
   <a href="https://github.com/TUSHANT-CSE/pulse"><img src="https://img.shields.io/badge/PULSE-Uptime%20monitoring-FF77C8?style=for-the-badge&logo=activity&logoColor=140A18&labelColor=161124" alt="Pulse uptime monitoring"></a>
   <a href="https://github.com/TUSHANT-CSE/payproof"><img src="https://img.shields.io/badge/PAYPROOF-UPI%20reconciliation-C4B5FD?style=for-the-badge&logo=github&logoColor=140A18&labelColor=161124" alt="PayProof UPI reconciliation"></a>
-  <a href="https://github.com/TUSHANT-CSE/tushant-portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-Three.js%20%2B%20Vite-67E8F9?style=for-the-badge&logo=vercel&logoColor=08171B&labelColor=161124" alt="Tushant portfolio"></a>
 </p>
 
 ## Selected work
 
 | Project | Focus |
 | :--- | :--- |
+| [StudyRoom](https://github.com/TUSHANT-CSE/studyroom) | Shared-focus MERN app with Socket.IO rooms, server-owned Pomodoro timers, and focus history. [Live app](https://studyroom-gilt.vercel.app/login) · **14 tests** |
 | [Pulse Signal Studio](https://github.com/TUSHANT-CSE/pulse) | Local-first uptime monitoring with SQLite, incident timelines, and SSE updates. [Live demo](https://tushant-cse.github.io/pulse/) · **69 tests** |
-| [PayProof](https://github.com/TUSHANT-CSE/payproof) | Reconciliation-first UPI collections with idempotent imports, a double-entry ledger, and signed outbox events. **29 tests** |
-| [Tushant Portfolio](https://github.com/TUSHANT-CSE/tushant-portfolio) | Privacy-first interactive portfolio built with Three.js, Vite, and vanilla JavaScript. |
+| [PayProof](https://github.com/TUSHANT-CSE/payproof) | UPI reconciliation with idempotent imports, a double-entry ledger, and signed outbox events. **29 tests** |
+| [CampusChat](https://github.com/TUSHANT-CSE/campuschat) | Real-time campus chat with rooms, invite codes, presence, and typing indicators. |
+| [Tushant Portfolio](https://github.com/TUSHANT-CSE/tushant-portfolio) | Privacy-first interactive portfolio built with Three.js and Vite. [Live site](https://tushant-cse.github.io/) |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,fastify,postgres,react,threejs,git&theme=dark" alt="TypeScript, JavaScript, Node.js, Python, Fastify, PostgreSQL, React, Three.js and Git">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,fastify,postgres,mongodb,react,threejs,git&theme=dark" alt="TypeScript, JavaScript, Node.js, Python, Fastify, PostgreSQL, MongoDB, React, Three.js and Git">
 </p>
 
 <p align="center">
