@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner.png?v=anime-1">
-    <img src="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner.webp?v=anime-1" width="100%" alt="Tushant — backend engineer and creative developer in a twilight wildflower field">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner.png?v=snow-1">
+    <img src="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner.webp?v=snow-1" width="100%" alt="Tushant — backend engineer and creative developer in a twilight wildflower field">
   </picture>
 </p>
 
@@ -13,7 +13,11 @@
   <a href="https://github.com/TUSHANT-CSE/payproof"><img src="https://img.shields.io/badge/PAYPROOF-UPI%20reconciliation-C4B5FD?style=for-the-badge&logo=github&logoColor=140A18&labelColor=161124" alt="PayProof UPI reconciliation"></a>
 </p>
 
-## Selected work
+## About me
+
+I’m **Tushant**, a computer science student in India building reliable backend systems and thoughtful interactive interfaces. I work across TypeScript, Node.js, PostgreSQL, React, and Three.js, and learn by shipping end-to-end projects.
+
+## Projects
 
 | Project | Focus |
 | :--- | :--- |
@@ -22,6 +26,8 @@
 | [PayProof](https://github.com/TUSHANT-CSE/payproof) | UPI reconciliation with idempotent imports, a double-entry ledger, and signed outbox events. **29 tests** |
 | [CampusChat](https://github.com/TUSHANT-CSE/campuschat) | Real-time campus chat with rooms, invite codes, presence, and typing indicators. |
 | [Tushant Portfolio](https://github.com/TUSHANT-CSE/tushant-portfolio) | Privacy-first interactive portfolio built with Three.js and Vite. [Live site](https://tushant-cse.github.io/) |
+
+<p align="center"><sub><a href="https://github.com/TUSHANT-CSE?tab=repositories">All repositories</a></sub></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,nodejs,python,fastify,postgres,mongodb,react,threejs,git&theme=dark" alt="TypeScript, JavaScript, Node.js, Python, Fastify, PostgreSQL, MongoDB, React, Three.js and Git">
