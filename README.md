@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner-snow.png?v=snow-2">
-    <img src="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner-snow.webp?v=snow-2" width="100%" alt="Tushant — backend engineer and creative developer in a twilight wildflower field">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner-dawn.png?v=dawn-1">
+    <img src="https://raw.githubusercontent.com/TUSHANT-CSE/TUSHANT-CSE/main/assets/profile-banner-dawn.webp?v=dawn-1" width="100%" alt="Tushant — backend engineer and creative developer in a twilight wildflower field">
   </picture>
 </p>
 
