@@ -16,6 +16,12 @@
 <p align="center"><sub><a href="docs/showcase/profile-cinematic-demo.mp4">Watch the 16-second selected-work reel</a></sub></p>
 
 <p align="center">
+  <a href="docs/showcase/profile-screenshot-overview.jpg"><img src="docs/showcase/profile-screenshot-overview.jpg" alt="Selected work by Tushant Yadav: StudyRoom, Pulse, PayProof, CampusChat, and portfolio" width="100%"></a>
+</p>
+
+<p align="center"><sub><a href="docs/showcase/profile-screenshot-overview.jpg">Selected work · actual interface gallery · 1920 × 1080</a></sub></p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1500&color=FF77C8&center=true&vCenter=true&width=620&lines=Code.+Catch.+Create.;Backend+engineering+%2B+creative+development;TypeScript+%7C+Node.js+%7C+PostgreSQL+%7C+Python;Real+systems.+Measured+claims.+Playful+interfaces." alt="Backend engineering, creative development and reliable state transitions">
 </p>
 
