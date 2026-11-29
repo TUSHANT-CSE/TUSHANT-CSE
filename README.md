@@ -3,10 +3,17 @@
 </p>
 
 <p align="center">
+  <a href="https://studyroom-gilt.vercel.app/login"><img src="https://img.shields.io/badge/LIVE-StudyRoom-35A875?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D241B" alt="Open the live StudyRoom capstone"></a>
   <a href="https://github.com/TUSHANT-CSE/pulse"><img src="https://img.shields.io/badge/FEATURED-Pulse%20Signal%20Studio-FF77C8?style=for-the-badge&logo=activity&logoColor=140A18&labelColor=161124" alt="Featured project: Pulse Signal Studio"></a>
-  <a href="https://tushant-cse.github.io/pulse/"><img src="https://img.shields.io/badge/LIVE%20DEMO-Try%20it-67E8F9?style=for-the-badge&logo=vercel&logoColor=08171B&labelColor=161124" alt="Open the Pulse live demo"></a>
+  <a href="https://tushant-cse.github.io/pulse/"><img src="https://img.shields.io/badge/LIVE%20DEMO-Try%20Pulse-67E8F9?style=for-the-badge&logo=vercel&logoColor=08171B&labelColor=161124" alt="Open the Pulse live demo"></a>
   <a href="https://github.com/TUSHANT-CSE/payproof"><img src="https://img.shields.io/badge/FINANCIAL%20SYSTEMS-PayProof-C4B5FD?style=for-the-badge&logo=github&logoColor=140A18&labelColor=161124" alt="Financial systems project: PayProof"></a>
 </p>
+
+<p align="center">
+  <a href="docs/showcase/profile-cinematic-demo.mp4"><img src="docs/showcase/profile-cinematic-poster.jpg" alt="Selected work by Tushant Yadav: StudyRoom, Pulse, and PayProof" width="100%"></a>
+</p>
+
+<p align="center"><sub><a href="docs/showcase/profile-cinematic-demo.mp4">Watch the 16-second selected-work reel</a></sub></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1500&color=FF77C8&center=true&vCenter=true&width=620&lines=Code.+Catch.+Create.;Backend+engineering+%2B+creative+development;TypeScript+%7C+Node.js+%7C+PostgreSQL+%7C+Python;Real+systems.+Measured+claims.+Playful+interfaces." alt="Backend engineering, creative development and reliable state transitions">
@@ -23,6 +30,17 @@ I learn by shipping end-to-end projects—from database constraints and APIs to 
 - **Currently exploring:** developer tools, observability, and applied AI
 
 ## Selected work
+
+### [StudyRoom](https://github.com/TUSHANT-CSE/studyroom) — shared-focus MERN capstone
+
+[**Live app →**](https://studyroom-gilt.vercel.app/login) &nbsp;·&nbsp; [Source](https://github.com/TUSHANT-CSE/studyroom) &nbsp;·&nbsp; **14 passing tests**
+
+A virtual study room with JWT authentication, host/member roles, Socket.IO presence and chat, server-authoritative Pomodoro timers, MongoDB aggregation leaderboards, and timezone-aware focus history.
+
+- Server-owned timer state and room membership checks
+- Bento dashboard, split-screen focus room, editorial history, and Nova onboarding
+- Procedural soundscapes, optional haptics, CSV export, and responsive mobile layouts
+- **React · Express · MongoDB · Socket.IO · Vercel · Render**
 
 ### [Pulse Signal Studio](https://github.com/TUSHANT-CSE/pulse) — local-first uptime monitoring
 
@@ -45,7 +63,13 @@ Marks a payment `RECONCILED` only when its UTR and amount match an imported bank
 
 Privacy-first interactive portfolio built with **Three.js, Vite, and vanilla JavaScript**.
 
-[Browse repository →](https://github.com/TUSHANT-CSE/tushant-portfolio)
+[Browse repository →](https://github.com/TUSHANT-CSE/tushant-portfolio) &nbsp;·&nbsp; [Open canonical portfolio](https://tushant-cse.github.io/)
+
+### [CampusChat](https://github.com/TUSHANT-CSE/campuschat)
+
+Real-time campus chat with public rooms, invite-code study groups, presence, typing indicators, and four themes.
+
+[Browse repository →](https://github.com/TUSHANT-CSE/campuschat) &nbsp;·&nbsp; **Node.js · Express · Socket.IO**
 
 ### More work
 
