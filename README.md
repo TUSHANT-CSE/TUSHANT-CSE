@@ -27,6 +27,12 @@ streak      1 day current · 2 days longest
   <img src="assets/stats.svg" alt="Terminal stats card: 22 public repos, 7 stars, 1 follower, 0 following, joined 2025-09-29, top language JavaScript, 93 contributions, plus a monthly repository activity bar strip" width="100%">
 </div>
 
+## `tushant@github ~ $ ./portrait.sh --dots`
+
+<div align="center">
+  <img src="assets/portrait.svg" alt="Dot-matrix portrait: green dots assembling into a head-and-shoulders figure from the public GitHub avatar" width="420">
+</div>
+
 ```console
 tushant@github ~ $ cat languages.txt
 javascript 10 | python 3 | css 2 | html 2 | hack 1 | typescript 1 | jupyter 1
@@ -56,4 +62,7 @@ authenticated GitHub GraphQL contribution calendar (93 contributions in the
 last year, 1-day current streak, 2-day longest streak).
 Links: GitHub, LinkedIn, X and email are listed; the email and social URLs
 were supplied by the account owner.
+Portrait: dot grid computed from the public GitHub avatar
+(avatars.githubusercontent.com/u/235111244, 460px), luminance-mapped with an
+inverted curve so the figure reads on the dark background; no external files.
 -->
