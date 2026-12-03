@@ -30,7 +30,7 @@ streak      1 day current · 2 days longest
 ## `tushant@github ~ $ ./portrait.sh --dots`
 
 <div align="center">
-  <img src="assets/portrait.svg" alt="Dot-matrix portrait: green dots assembling into a head-and-shoulders figure from the public GitHub avatar" width="420">
+  <img src="assets/portrait.svg?v=2" alt="Dot-matrix portrait: green dots forming a head-and-shoulders figure from the public GitHub avatar" width="420">
 </div>
 
 ```console
