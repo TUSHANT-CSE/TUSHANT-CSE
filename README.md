@@ -9,7 +9,7 @@ and find inspiration in nature. Growing one commit at a time.
 ```
 
 <div align="center">
-  <img src="assets/whoami-stats.svg" alt="Terminal card: whoami --stats output on the left (name TUSHANT, India, joined 2025-09-29, 22 public repos, 7 stars, 1 follower, 0 following, top language JavaScript, 93 contributions, 1-day current streak) and the dot-matrix portrait from the public GitHub avatar on the right" width="100%">
+  <img src="assets/whoami-stats.svg" alt="Terminal card: whoami --stats output on the left (name TUSHANT, India, joined 2025-09-29, 22 public repos, 7 stars, 1 follower, 0 following, top language JavaScript, 93 contributions, 1-day current streak) and a looping dot-matrix half-body portrait (head to chest) from the public GitHub avatar on the right" width="100%">
 </div>
 
 ```console
@@ -42,8 +42,11 @@ last year, 1-day current streak, 2-day longest streak).
 Links: GitHub, LinkedIn, X and email are listed; the email and social URLs
 were supplied by the account owner.
 Portrait: dot grid computed from the public GitHub avatar
-(avatars.githubusercontent.com/u/235111244, 460px), luminance-mapped with an
-inverted curve so the figure reads on the dark background; it sits on the right
-half of assets/whoami-stats.svg, next to the whoami --stats figures; no
-external files.
+(avatars.githubusercontent.com/u/235111244, 460px), cropped head-to-chest and
+luminance-mapped with an inverted curve so the figure reads on the dark
+background; it sits on the right half of assets/whoami-stats.svg, next to the
+whoami --stats figures. A band-level fill-brightness wave loops across the dots
+(staggered begin, repeatCount indefinite); the static frame keeps every dot's
+fill-opacity at 0.55 or above, and no animation changes opacity. No external
+files.
 -->
