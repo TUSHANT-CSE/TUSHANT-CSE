@@ -8,29 +8,8 @@ Building with purpose, learning with curiosity. Stay humble, be kind,
 and find inspiration in nature. Growing one commit at a time.
 ```
 
-## `tushant@github ~ $ whoami --stats`
-
-```console
-name        TUSHANT
-location    India
-joined      2025-09-29
-repos       22 public
-stars       7
-followers   1
-following   0
-top lang    JavaScript (10 repos)
-activity    93 contributions (last 12 mo)
-streak      1 day current · 2 days longest
-```
-
 <div align="center">
-  <img src="assets/stats.svg" alt="Terminal stats card: 22 public repos, 7 stars, 1 follower, 0 following, joined 2025-09-29, top language JavaScript, 93 contributions, plus a monthly repository activity bar strip" width="100%">
-</div>
-
-## `tushant@github ~ $ ./portrait.sh --dots`
-
-<div align="center">
-  <img src="assets/portrait-dots.svg" alt="Dot-matrix portrait: green dots forming a head-and-shoulders figure from the public GitHub avatar" width="420">
+  <img src="assets/whoami-stats.svg" alt="Terminal card: whoami --stats output on the left (name TUSHANT, India, joined 2025-09-29, 22 public repos, 7 stars, 1 follower, 0 following, top language JavaScript, 93 contributions, 1-day current streak) and the dot-matrix portrait from the public GitHub avatar on the right" width="100%">
 </div>
 
 ```console
@@ -64,5 +43,7 @@ Links: GitHub, LinkedIn, X and email are listed; the email and social URLs
 were supplied by the account owner.
 Portrait: dot grid computed from the public GitHub avatar
 (avatars.githubusercontent.com/u/235111244, 460px), luminance-mapped with an
-inverted curve so the figure reads on the dark background; no external files.
+inverted curve so the figure reads on the dark background; it sits on the right
+half of assets/whoami-stats.svg, next to the whoami --stats figures; no
+external files.
 -->
