@@ -47,13 +47,13 @@ All repositories: [github.com/TUSHANT-CSE?tab=repositories](https://github.com/T
 
 ## `tushant@github ~ $ ./links.sh`
 
-[`github`](https://github.com/TUSHANT-CSE)
+[`github`](https://github.com/TUSHANT-CSE) · [`linkedin`](https://www.linkedin.com/in/tushant-yadav-460626395) · [`x`](https://x.com/TUSHANT0077) · [`email`](mailto:raotusu@gmail.com)
 
 <!--
 Verified data (2026-12-03): api.github.com/users/TUSHANT-CSE,
 api.github.com/users/TUSHANT-CSE/repos?per_page=100&sort=updated, and the
 authenticated GitHub GraphQL contribution calendar (93 contributions in the
 last year, 1-day current streak, 2-day longest streak).
-Links: no website, LinkedIn or X account is exposed on the profile or repo
-metadata; the account email is not public, so only the GitHub URL is listed.
+Links: GitHub, LinkedIn, X and email are listed; the email and social URLs
+were supplied by the account owner.
 -->
