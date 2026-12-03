@@ -32,7 +32,7 @@ All repositories: [github.com/TUSHANT-CSE?tab=repositories](https://github.com/T
 
 ## `tushant@github ~ $ ./links.sh`
 
-[`github`](https://github.com/TUSHANT-CSE) · [`linkedin`](https://www.linkedin.com/in/tushant-yadav-460626395) · [`x`](https://x.com/TUSHANT0077) · [`email`](mailto:raotusu@gmail.com)
+[`github`](https://github.com/TUSHANT-CSE) · [`LinkedIn · tushant-yadav-460626395`](https://www.linkedin.com/in/tushant-yadav-460626395) · [`X · @TUSHANT0077`](https://x.com/TUSHANT0077) · [`email`](mailto:raotusu@gmail.com)
 
 <!--
 Verified data (2026-12-03): api.github.com/users/TUSHANT-CSE,
