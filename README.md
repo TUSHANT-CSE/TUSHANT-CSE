@@ -19,10 +19,12 @@ stars       7
 followers   1
 following   0
 top lang    JavaScript (10 repos)
+activity    93 contributions (last 12 mo)
+streak      1 day current · 2 days longest
 ```
 
 <div align="center">
-  <img src="assets/stats.svg" alt="Terminal stats card: 22 public repos, 7 stars, 1 follower, 0 following, joined 2025-09-29, top language JavaScript, plus a monthly repository activity bar strip" width="100%">
+  <img src="assets/stats.svg" alt="Terminal stats card: 22 public repos, 7 stars, 1 follower, 0 following, joined 2025-09-29, top language JavaScript, 93 contributions, plus a monthly repository activity bar strip" width="100%">
 </div>
 
 ```console
@@ -45,32 +47,13 @@ All repositories: [github.com/TUSHANT-CSE?tab=repositories](https://github.com/T
 
 ## `tushant@github ~ $ ./links.sh`
 
-| badge | target |
-| :-- | :-- |
-| `github` | [github.com/TUSHANT-CSE](https://github.com/TUSHANT-CSE) |
-| `website` | {{WEBSITE}} |
-| `linkedin` | {{LINKEDIN_URL}} |
-| `x` | {{X_URL}} |
-| `email` | {{EMAIL}} |
-
-## `tushant@github ~ $ cat placeholders.txt`
-
-```console
-# contributions and streaks are not exposed by the GitHub REST API
-{{CONTRIBUTIONS}}    total contributions, last year
-{{CURRENT_STREAK}}   current contribution streak (days)
-{{LONGEST_STREAK}}   longest contribution streak (days)
-
-# profile fields that are empty on api.github.com
-{{WEBSITE}}          personal site URL
-{{LINKEDIN_URL}}     LinkedIn profile URL
-{{X_URL}}            X / Twitter profile URL
-{{EMAIL}}            contact email
-```
+[`github`](https://github.com/TUSHANT-CSE)
 
 <!--
-Placeholders to fill: {{CONTRIBUTIONS}}, {{CURRENT_STREAK}}, {{LONGEST_STREAK}},
-{{WEBSITE}}, {{LINKEDIN_URL}}, {{X_URL}}, {{EMAIL}}.
-Verified data sources (2026-12-03): api.github.com/users/TUSHANT-CSE and
-api.github.com/users/TUSHANT-CSE/repos?per_page=100&sort=updated.
+Verified data (2026-12-03): api.github.com/users/TUSHANT-CSE,
+api.github.com/users/TUSHANT-CSE/repos?per_page=100&sort=updated, and the
+authenticated GitHub GraphQL contribution calendar (93 contributions in the
+last year, 1-day current streak, 2-day longest streak).
+Links: no website, LinkedIn or X account is exposed on the profile or repo
+metadata; the account email is not public, so only the GitHub URL is listed.
 -->
