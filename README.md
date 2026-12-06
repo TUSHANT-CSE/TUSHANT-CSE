@@ -22,6 +22,7 @@ javascript 10 | python 3 | css 2 | html 2 | hack 1 | typescript 1 | jupyter 1
 
 | repo | language | stars | description |
 | :-- | :-- | --: | :-- |
+| [noir-atelier](https://github.com/TUSHANT-CSE/noir-atelier) | JavaScript | 1 | A full-stack storefront where the hero is a scroll-driven room and a pull-cord animates the interface between obsidian and ivory — React 19, Express 5, MongoDB, guest checkout with transactional stock, and 55 browser checks plus 46 unit tests running in CI. |
 | [campuschat](https://github.com/TUSHANT-CSE/campuschat) | JavaScript | 1 | A polished real-time campus chat app with public rooms, private invite-code rooms, multi-user presence, typing indicators, and four color themes. |
 | [pulse](https://github.com/TUSHANT-CSE/pulse) | JavaScript | 1 | A 3D-animated uptime console with safe HTTP checks, SQLite history, incident timelines, and an interactive browser-only portfolio demo. |
 | [tushant-portfolio](https://github.com/TUSHANT-CSE/tushant-portfolio) | JavaScript | 1 | A privacy-first interactive 3D developer portfolio built with Vite, Three.js, and vanilla JavaScript. |
@@ -48,4 +49,7 @@ excluded from the crop and kept in the panel caption instead. Sits on the right
 half of assets/whoami-stats.svg, next to the whoami --stats figures. The dots
 breathe 72%-100% opacity over 3.4s (group-level, repeatCount indefinite); the
 static frame stays fully legible and no dot moves. No external files.
+noir-atelier row added 2026-12-06 from the repository itself (description, language
+and star count read from api.github.com/repos/TUSHANT-CSE/noir-atelier the day it
+was published; the two suite counts are the CI jobs on its main branch).
 -->
