@@ -22,7 +22,7 @@ javascript 10 | python 3 | css 2 | html 2 | hack 1 | typescript 1 | jupyter 1
 
 | repo | language | stars | description |
 | :-- | :-- | --: | :-- |
-| [noir-atelier](https://github.com/TUSHANT-CSE/noir-atelier) | JavaScript | 1 | A full-stack storefront where the hero is a scroll-driven room and a pull-cord animates the interface between obsidian and ivory — React 19, Express 5, MongoDB, guest checkout with transactional stock, and 55 browser checks plus 46 unit tests running in CI. |
+| [noir-atelier](https://github.com/TUSHANT-CSE/noir-atelier) | JavaScript | 1 | A full-stack storefront where the hero is a scroll-driven room and a pull-cord animates the interface between obsidian and ivory — React 19, Express 5, MongoDB, guest checkout with transactional stock, and 55 browser checks plus 46 unit tests running in CI. Live: [noir-atelier-seven.vercel.app](https://noir-atelier-seven.vercel.app) · [v1.0.0 with the demo film](https://github.com/TUSHANT-CSE/noir-atelier/releases/tag/v1.0.0) |
 | [campuschat](https://github.com/TUSHANT-CSE/campuschat) | JavaScript | 1 | A polished real-time campus chat app with public rooms, private invite-code rooms, multi-user presence, typing indicators, and four color themes. |
 | [pulse](https://github.com/TUSHANT-CSE/pulse) | JavaScript | 1 | A 3D-animated uptime console with safe HTTP checks, SQLite history, incident timelines, and an interactive browser-only portfolio demo. |
 | [tushant-portfolio](https://github.com/TUSHANT-CSE/tushant-portfolio) | JavaScript | 1 | A privacy-first interactive 3D developer portfolio built with Vite, Three.js, and vanilla JavaScript. |
@@ -40,6 +40,8 @@ Verified data (2026-12-03): api.github.com/users/TUSHANT-CSE,
 api.github.com/users/TUSHANT-CSE/repos?per_page=100&sort=updated, and the
 authenticated GitHub GraphQL contribution calendar (93 contributions in the
 last year, 1-day current streak, 2-day longest streak).
+The noir-atelier row, its live URL and its release link were read from
+the repository and the deployment on 2026-12-06, the day it was published.
 Links: GitHub, LinkedIn, X and email are listed; the email and social URLs
 were supplied by the account owner.
 Panel artwork: rocket launch rendered as a fine dot grid (108x108, 2362 dots
