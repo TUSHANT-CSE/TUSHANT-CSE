@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="wTitle wDesc">
   <title id="wTitle">TUSHANT - whoami --stats terminal card with dot-matrix rocket</title>
-  <desc id="wDesc">Two-column terminal card. Left: whoami --stats output, 22 public repos, 7 stars, 1 follower, 0 following, joined 2025-09-29, top language JavaScript, 93 contributions, 1-day current streak. Right: a 108 by 108 grid of fine green particle dots forming a launching rocket with a bright exhaust plume over a starfield, from artwork credited to Dogan Ural, breathing 72%-100% opacity.</desc>
+  <desc id="wDesc">Two-column terminal card. Left: whoami --stats output, 22 public repos, 7 stars, 1 follower, 0 following, joined 2025-09-29, top language JavaScript, 118 contributions, 1-day current streak. Right: a 108 by 108 grid of fine green particle dots forming a launching rocket with a bright exhaust plume over a starfield, from artwork credited to Dogan Ural, breathing 72%-100% opacity.</desc>
 
   <rect x="0" y="0" width="1000" height="440" rx="14" fill="#0d1117"/>
   <rect x="0" y="0" width="1000" height="40" rx="14" fill="#161b22"/>
@@ -33,7 +33,7 @@
   <text x="40" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">top lang</text>
   <text x="136" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#39d353">JavaScript</text>
   <text x="40" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">activity</text>
-  <text x="136" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#39d353">93 contributions (12 mo)</text>
+  <text x="136" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#39d353">118 contributions (12 mo)</text>
   <text x="40" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">streak</text>
   <text x="136" y="344" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c9d1d9">1 day current  ·  2 days longest</text>
 
